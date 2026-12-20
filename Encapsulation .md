@@ -32,10 +32,11 @@ class Rectangle:
     def display(self):
         print("Length:", self.__length)
         print("Breadth:", self.__breadth)
-```
+
 
 obj = Rectangle(10, 5)
 obj.display()
+```
 ## Output
 Length: 10
 Breadth: 5
